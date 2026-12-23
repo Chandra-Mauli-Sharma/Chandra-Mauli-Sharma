@@ -1,27 +1,35 @@
-# Hi, I'm Chandra Mauli Sharma
+<a href="https://chandra-mauli-sharma.github.io"><img src="images/banner.webp" width="100%" alt="Chandra Mauli Sharma, software engineer at Purplle.com. Ideas, built into real software."></a>
 
-I'm a software engineer at **Purplle.com**, where I build backend services for e-commerce with NestJS and Node.js. Outside work I build Android apps, developer tools and games.
+I build backend services for e-commerce with NestJS and Node.js at **Purplle.com**. Outside work I make Android apps, developer tools and games, and I like to take them all the way to something people can install.
 
-[Portfolio](https://chandra-mauli-sharma.github.io) · [LinkedIn](https://www.linkedin.com/in/chandra-mauli-sharma-375b87200/) · [X](https://twitter.com/Chandra65827611)
+**[Portfolio](https://chandra-mauli-sharma.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/chandra-mauli-sharma-375b87200/)** &nbsp;·&nbsp; **[X](https://twitter.com/Chandra65827611)**
 
 ## What I'm building
 
-**[EdgeLM](https://github.com/Chandra-Mauli-Sharma/EdgeLM)** · Kotlin, Android<br>
-A shared AI runtime that runs language models on the phone, privately and offline. Download a model once, and every app that supports EdgeLM can use it. [Website](https://chandra-mauli-sharma.github.io/EdgeLM/) · [Google Play](https://play.google.com/store/apps/details?id=ai.edgelm.runtime)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Chandra-Mauli-Sharma/EdgeLM"><img src="images/edgelm.webp" width="100%" alt="EdgeLM: AI that runs on your phone, private and offline"></a>
+<p>A shared AI runtime for Android. Download a model once, and every app that supports EdgeLM can use it, without sending anything to a server.</p>
+<p><b><a href="https://play.google.com/store/apps/details?id=ai.edgelm.runtime">Google Play</a></b> · <a href="https://chandra-mauli-sharma.github.io/EdgeLM/">Website</a> · <a href="https://github.com/Chandra-Mauli-Sharma/EdgeLM">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://chandra-mauli-sharma.github.io/storelight/"><img src="images/storelight.webp" width="100%" alt="Storelight: one careful desktop app for seven databases"></a>
+<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, MongoDB and Redis. It shows you every change before it saves it. Try it with <code>npx storelight@latest</code>.</p>
+<p><b><a href="https://chandra-mauli-sharma.github.io/storelight/">Website</a></b> · <a href="https://www.npmjs.com/package/storelight">npm</a></p>
+</td>
+</tr>
+</table>
 
-**[Storelight](https://chandra-mauli-sharma.github.io/storelight/)** · TypeScript, Electron<br>
-A desktop client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, MongoDB and Redis, for macOS, Windows and Linux. Install it with `npx storelight@latest`.
+I also work on **[Oxmies](https://github.com/oxmies/oxmies)**, a Go library with one way to define data models for SQL databases, MongoDB and Redis.
 
-**[Oxmies](https://github.com/oxmies/oxmies)** · Go<br>
-One way to define data models for SQL databases, MongoDB and Redis.
+## Merged into other projects
 
-## Open source
-
-- **[Bitwarden](https://github.com/bitwarden/clients/pull/11049)**: fixed the type that is set when you add a new item
-- **[AnkiDroid](https://github.com/ankidroid/Anki-Android/pull/13635)**: added a keyboard shortcut for Find in the card browser
+| Project | What I changed |
+| --- | --- |
+| [Bitwarden](https://github.com/bitwarden/clients/pull/11049) | Fixed the type that is set when you add a new item |
+| [AnkiDroid](https://github.com/ankidroid/Anki-Android/pull/13635) | Added a keyboard shortcut for Find in the card browser |
 
 ## What I work with
 
-**Backend:** TypeScript, Node.js, NestJS, REST APIs, microservices<br>
-**Mobile:** Kotlin, Java, Android, on-device AI<br>
-**Also:** React, C++, Firebase, Git
+<img src="images/tools.webp" width="100%" alt="NestJS, Node.js, TypeScript, Kotlin, Android, Java, React, C++, Firebase and Git">
