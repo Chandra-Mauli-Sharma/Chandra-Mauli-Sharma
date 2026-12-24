@@ -15,7 +15,7 @@ I build backend services for e-commerce with NestJS and Node.js at **Purplle.com
 </td>
 <td width="50%" valign="top">
 <a href="https://chandra-mauli-sharma.github.io/storelight/"><img src="images/storelight.webp" width="100%" alt="Storelight: one careful desktop app for eight databases"></a>
-<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, MongoDB and Redis. It shows you every change before it saves it. Try it with <code>npx storelight@latest</code>.</p>
+<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, DuckDB, ClickHouse, MongoDB, Elasticsearch and Redis. It shows you every change before it saves it. Try it with <code>npx storelight@latest</code>.</p>
 <p><b><a href="https://chandra-mauli-sharma.github.io/storelight/">Website</a></b> · <a href="https://www.npmjs.com/package/storelight">npm</a></p>
 </td>
 </tr>
