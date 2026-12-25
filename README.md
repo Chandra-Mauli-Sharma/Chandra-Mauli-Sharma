@@ -14,8 +14,8 @@ I build backend services for e-commerce with NestJS and Node.js at **Purplle.com
 <p><b><a href="https://play.google.com/store/apps/details?id=ai.edgelm.runtime">Google Play</a></b> · <a href="https://chandra-mauli-sharma.github.io/EdgeLM/">Website</a> · <a href="https://github.com/Chandra-Mauli-Sharma/EdgeLM">Source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://chandra-mauli-sharma.github.io/storelight/"><img src="images/storelight.webp" width="100%" alt="Storelight: one careful desktop app for eight databases"></a>
-<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, DuckDB, ClickHouse, MongoDB, Cassandra, DynamoDB, Elasticsearch and Redis. It shows you every change before it saves it. Try it with <code>npx storelight@latest</code>.</p>
+<a href="https://chandra-mauli-sharma.github.io/storelight/"><img src="images/storelight.webp" width="100%" alt="Storelight: let AI work with your database, without giving it the keys"></a>
+<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, DuckDB, ClickHouse, MongoDB, Cassandra, DynamoDB, Elasticsearch and Redis. Free and open source. AI tools see only what you share, and you approve what they change. Try it with <code>npx storelight@latest</code>.</p>
 <p><b><a href="https://chandra-mauli-sharma.github.io/storelight/">Website</a></b> · <a href="https://www.npmjs.com/package/storelight">npm</a></p>
 </td>
 </tr>
