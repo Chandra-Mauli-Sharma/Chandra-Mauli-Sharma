@@ -15,8 +15,8 @@ I build backend services for e-commerce with NestJS and Node.js at **Purplle.com
 </td>
 <td width="50%" valign="top">
 <a href="https://chandra-mauli-sharma.github.io/storelight/"><img src="images/storelight.webp" width="100%" alt="Storelight: let AI work with your database, without giving it the keys"></a>
-<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, DuckDB, ClickHouse, BigQuery, Snowflake, Trino, InfluxDB, MongoDB, CouchDB, Neo4j, Cassandra, DynamoDB, Elasticsearch and Redis. Free and open source. AI tools see only what you share, and you approve what they change. Try it with <code>npx storelight@latest</code>.</p>
-<p><b><a href="https://chandra-mauli-sharma.github.io/storelight/">Website</a></b> · <a href="https://chandra-mauli-sharma.github.io/storelight/try/">Try it in your browser</a> · <a href="https://www.npmjs.com/package/storelight">npm</a></p>
+<p>A client for MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, DuckDB, ClickHouse, BigQuery, Snowflake, Trino, InfluxDB, MongoDB, CouchDB, Neo4j, Cassandra, DynamoDB, Elasticsearch and Redis. Free and open source. AI tools see only what you share, and you approve what they change. Try it with <code>npx storelight@latest</code>. A team can run it on its own server, and a GitHub Action checks database changes in pull requests.</p>
+<p><b><a href="https://chandra-mauli-sharma.github.io/storelight/">Website</a></b> · <a href="https://chandra-mauli-sharma.github.io/storelight/try/">Try it in your browser</a> · <a href="https://chandra-mauli-sharma.github.io/storelight/teams/">For teams</a> · <a href="https://chandra-mauli-sharma.github.io/storelight/check/">Check pull requests</a> · <a href="https://www.npmjs.com/package/storelight">npm</a></p>
 </td>
 </tr>
 </table>
